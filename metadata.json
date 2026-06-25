@@ -1,0 +1,6 @@
+{
+  "name": "SIPERSURAT",
+  "description": "Sistem Informasi Persuratan dan Database Kader PC GP Ansor Kraksaan",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
